@@ -1,0 +1,40 @@
+{
+  "navbar": {
+    "home": "Home",
+    "products": "Products",
+    "contact": "Contact",
+    "switch_label": "ES"
+  },
+"home": {
+    "title": "JLGG Investments",
+    "subtitle": "Distributor of Premium Meat",
+    "slogan": "Your customers deserve the best, and we offer it to you",
+    "hero_cta_primary": "View Catalog",
+    "hero_cta_secondary": "Contact Us"
+  },
+  "footer": {
+    "about_title": "About Us",
+    "about_text": "Distributors of premium meat cuts for restaurants, hotels, and demanding households. Guaranteed quality from the farm to your table.",
+    "links_title": "Quick Links",
+    "contact_title": "Contact",
+    "address": "123 Main St, San Antonio, Texas",
+    "phone": "+52 (55) 1234-5678",
+    "email": "sales@jlgginvestments.com",
+    "rights": "All rights reserved."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about our cuts or want to place a wholesale order? Drop us a line.",
+    "form": {
+      "name_label": "Full Name",
+      "name_placeholder": "e.g. John Doe",
+      "email_label": "Email Address",
+      "email_placeholder": "your.email@example.com",
+      "phone_label": "Phone Number (Optional)",
+      "phone_placeholder": "e.g. 55 1234 5678",
+      "message_label": "Message or Order",
+      "message_placeholder": "How can we help you?",
+      "submit_button": "Send Message"
+    }
+  }
+}
